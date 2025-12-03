@@ -1,0 +1,610 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|c:\\users\\luigu\\onedrive\\documentos\\2025\\7mo semestre\\patrones\\u4\\reproductormusicadecorador3\\reproductormusicadecoradorforms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|solutionrelative:reproductormusicadecoradorforms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecoradorforms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|solutionrelative:reproductormusicadecoradorforms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecoradorforms\\adaptadorireproductoraudio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|solutionrelative:reproductormusicadecoradorforms\\adaptadorireproductoraudio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecoradorforms\\adaptadorfabricareproductores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|solutionrelative:reproductormusicadecoradorforms\\adaptadorfabricareproductores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecoradorforms\\adaptadorwav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|solutionrelative:reproductormusicadecoradorforms\\adaptadorwav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecoradorforms\\adaptadormp3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|solutionrelative:reproductormusicadecoradorforms\\adaptadormp3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecoradorforms\\pesoligeroalbum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|solutionrelative:reproductormusicadecoradorforms\\pesoligeroalbum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecoradorforms\\pesoligeroartista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|solutionrelative:reproductormusicadecoradorforms\\pesoligeroartista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecoradorforms\\decoradorefecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|solutionrelative:reproductormusicadecoradorforms\\decoradorefecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecoradorforms\\decoradorefectoaltaresolucion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|solutionrelative:reproductormusicadecoradorforms\\decoradorefectoaltaresolucion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecoradorforms\\decoradorefectoconcierto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|solutionrelative:reproductormusicadecoradorforms\\decoradorefectoconcierto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecoradorforms\\decoradorefectovelocidadx2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|solutionrelative:reproductormusicadecoradorforms\\decoradorefectovelocidadx2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecoradorforms\\decoradorcancionbasica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|solutionrelative:reproductormusicadecoradorforms\\decoradorcancionbasica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecoradorforms\\decoradorcomponentecancion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|solutionrelative:reproductormusicadecoradorforms\\decoradorcomponentecancion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecoradorforms\\formmemoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|solutionrelative:reproductormusicadecoradorforms\\formmemoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecoradorforms\\formmemoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|solutionrelative:reproductormusicadecoradorforms\\formmemoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecoradorforms\\formefectos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|solutionrelative:reproductormusicadecoradorforms\\formefectos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecoradorforms\\formefectos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|solutionrelative:reproductormusicadecoradorforms\\formefectos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecoradorforms\\formeditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|solutionrelative:reproductormusicadecoradorforms\\formeditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecoradorforms\\formeditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|solutionrelative:reproductormusicadecoradorforms\\formeditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecoradorforms\\pesoligerofabricaalbumes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|solutionrelative:reproductormusicadecoradorforms\\pesoligerofabricaalbumes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecoradorforms\\pesoligerofabricaartistas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|solutionrelative:reproductormusicadecoradorforms\\pesoligerofabricaartistas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecoradorforms\\pesoligerofabricatiposefecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|solutionrelative:reproductormusicadecoradorforms\\pesoligerofabricatiposefecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecoradorforms\\pesoligerotipoefecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54F1A1BC-C12C-4FC3-B149-D67C3AFD5E6E}|ReproductorMusicaDecoradorForms\\ReproductorMusicaDecoradorForms.csproj|solutionrelative:reproductormusicadecoradorforms\\pesoligerotipoefecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69566ED1-6859-41B8-A670-0D887A82AEA8}|ReproductorMusicaDecorador\\ReproductorMusicaDecorador.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecorador\\decoradorcancionbasica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69566ED1-6859-41B8-A670-0D887A82AEA8}|ReproductorMusicaDecorador\\ReproductorMusicaDecorador.csproj|solutionrelative:reproductormusicadecorador\\decoradorcancionbasica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69566ED1-6859-41B8-A670-0D887A82AEA8}|ReproductorMusicaDecorador\\ReproductorMusicaDecorador.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecorador\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69566ED1-6859-41B8-A670-0D887A82AEA8}|ReproductorMusicaDecorador\\ReproductorMusicaDecorador.csproj|solutionrelative:reproductormusicadecorador\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69566ED1-6859-41B8-A670-0D887A82AEA8}|ReproductorMusicaDecorador\\ReproductorMusicaDecorador.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecorador\\pesoligerotipoefecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69566ED1-6859-41B8-A670-0D887A82AEA8}|ReproductorMusicaDecorador\\ReproductorMusicaDecorador.csproj|solutionrelative:reproductormusicadecorador\\pesoligerotipoefecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69566ED1-6859-41B8-A670-0D887A82AEA8}|ReproductorMusicaDecorador\\ReproductorMusicaDecorador.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecorador\\pesoligerofabricatiposefecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69566ED1-6859-41B8-A670-0D887A82AEA8}|ReproductorMusicaDecorador\\ReproductorMusicaDecorador.csproj|solutionrelative:reproductormusicadecorador\\pesoligerofabricatiposefecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69566ED1-6859-41B8-A670-0D887A82AEA8}|ReproductorMusicaDecorador\\ReproductorMusicaDecorador.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecorador\\pesoligerofabricaartistas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69566ED1-6859-41B8-A670-0D887A82AEA8}|ReproductorMusicaDecorador\\ReproductorMusicaDecorador.csproj|solutionrelative:reproductormusicadecorador\\pesoligerofabricaartistas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69566ED1-6859-41B8-A670-0D887A82AEA8}|ReproductorMusicaDecorador\\ReproductorMusicaDecorador.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecorador\\pesoligerofabricaalbumes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69566ED1-6859-41B8-A670-0D887A82AEA8}|ReproductorMusicaDecorador\\ReproductorMusicaDecorador.csproj|solutionrelative:reproductormusicadecorador\\pesoligerofabricaalbumes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69566ED1-6859-41B8-A670-0D887A82AEA8}|ReproductorMusicaDecorador\\ReproductorMusicaDecorador.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecorador\\pesoligeroartista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69566ED1-6859-41B8-A670-0D887A82AEA8}|ReproductorMusicaDecorador\\ReproductorMusicaDecorador.csproj|solutionrelative:reproductormusicadecorador\\pesoligeroartista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69566ED1-6859-41B8-A670-0D887A82AEA8}|ReproductorMusicaDecorador\\ReproductorMusicaDecorador.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecorador\\pesoligeroalbum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69566ED1-6859-41B8-A670-0D887A82AEA8}|ReproductorMusicaDecorador\\ReproductorMusicaDecorador.csproj|solutionrelative:reproductormusicadecorador\\pesoligeroalbum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69566ED1-6859-41B8-A670-0D887A82AEA8}|ReproductorMusicaDecorador\\ReproductorMusicaDecorador.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecorador\\decoradorefectovelocidadx2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69566ED1-6859-41B8-A670-0D887A82AEA8}|ReproductorMusicaDecorador\\ReproductorMusicaDecorador.csproj|solutionrelative:reproductormusicadecorador\\decoradorefectovelocidadx2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69566ED1-6859-41B8-A670-0D887A82AEA8}|ReproductorMusicaDecorador\\ReproductorMusicaDecorador.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecorador\\decoradorefectoconcierto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69566ED1-6859-41B8-A670-0D887A82AEA8}|ReproductorMusicaDecorador\\ReproductorMusicaDecorador.csproj|solutionrelative:reproductormusicadecorador\\decoradorefectoconcierto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69566ED1-6859-41B8-A670-0D887A82AEA8}|ReproductorMusicaDecorador\\ReproductorMusicaDecorador.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecorador\\decoradorefectoaltaresolucion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69566ED1-6859-41B8-A670-0D887A82AEA8}|ReproductorMusicaDecorador\\ReproductorMusicaDecorador.csproj|solutionrelative:reproductormusicadecorador\\decoradorefectoaltaresolucion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69566ED1-6859-41B8-A670-0D887A82AEA8}|ReproductorMusicaDecorador\\ReproductorMusicaDecorador.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecorador\\decoradorefecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69566ED1-6859-41B8-A670-0D887A82AEA8}|ReproductorMusicaDecorador\\ReproductorMusicaDecorador.csproj|solutionrelative:reproductormusicadecorador\\decoradorefecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69566ED1-6859-41B8-A670-0D887A82AEA8}|ReproductorMusicaDecorador\\ReproductorMusicaDecorador.csproj|C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\reproductormusicadecorador\\decoradorcomponentecancion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69566ED1-6859-41B8-A670-0D887A82AEA8}|ReproductorMusicaDecorador\\ReproductorMusicaDecorador.csproj|solutionrelative:reproductormusicadecorador\\decoradorcomponentecancion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdaptadorIReproductorAudio.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\AdaptadorIReproductorAudio.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecoradorForms\\AdaptadorIReproductorAudio.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\AdaptadorIReproductorAudio.cs",
+              "RelativeToolTip": "ReproductorMusicaDecoradorForms\\AdaptadorIReproductorAudio.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:56:45.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\Form1.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecoradorForms\\Form1.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\Form1.cs [Design]",
+              "RelativeToolTip": "ReproductorMusicaDecoradorForms\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:50:54.068Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\Form1.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecoradorForms\\Form1.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\Form1.cs",
+              "RelativeToolTip": "ReproductorMusicaDecoradorForms\\Form1.cs",
+              "ViewState": "AQIAABoAAAAAAAAAAAAwwC8AAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:51:24.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdaptadorMp3.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\AdaptadorMp3.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecoradorForms\\AdaptadorMp3.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\AdaptadorMp3.cs",
+              "RelativeToolTip": "ReproductorMusicaDecoradorForms\\AdaptadorMp3.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:58:18.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdaptadorWav.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\AdaptadorWav.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecoradorForms\\AdaptadorWav.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\AdaptadorWav.cs",
+              "RelativeToolTip": "ReproductorMusicaDecoradorForms\\AdaptadorWav.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:57:13.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdaptadorFabricaReproductores.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\AdaptadorFabricaReproductores.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecoradorForms\\AdaptadorFabricaReproductores.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\AdaptadorFabricaReproductores.cs",
+              "RelativeToolTip": "ReproductorMusicaDecoradorForms\\AdaptadorFabricaReproductores.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T07:02:13.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PesoLigeroAlbum.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\PesoLigeroAlbum.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecoradorForms\\PesoLigeroAlbum.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\PesoLigeroAlbum.cs",
+              "RelativeToolTip": "ReproductorMusicaDecoradorForms\\PesoLigeroAlbum.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:09:39.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PesoLigeroArtista.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\PesoLigeroArtista.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecoradorForms\\PesoLigeroArtista.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\PesoLigeroArtista.cs",
+              "RelativeToolTip": "ReproductorMusicaDecoradorForms\\PesoLigeroArtista.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:09:41.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DecoradorEfecto.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\DecoradorEfecto.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecoradorForms\\DecoradorEfecto.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\DecoradorEfecto.cs",
+              "RelativeToolTip": "ReproductorMusicaDecoradorForms\\DecoradorEfecto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:09:25.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DecoradorEfectoAltaResolucion.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\DecoradorEfectoAltaResolucion.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecoradorForms\\DecoradorEfectoAltaResolucion.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\DecoradorEfectoAltaResolucion.cs",
+              "RelativeToolTip": "ReproductorMusicaDecoradorForms\\DecoradorEfectoAltaResolucion.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:09:32.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DecoradorEfectoConcierto.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\DecoradorEfectoConcierto.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecoradorForms\\DecoradorEfectoConcierto.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\DecoradorEfectoConcierto.cs",
+              "RelativeToolTip": "ReproductorMusicaDecoradorForms\\DecoradorEfectoConcierto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:09:34.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DecoradorEfectoVelocidadX2.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\DecoradorEfectoVelocidadX2.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecoradorForms\\DecoradorEfectoVelocidadX2.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\DecoradorEfectoVelocidadX2.cs",
+              "RelativeToolTip": "ReproductorMusicaDecoradorForms\\DecoradorEfectoVelocidadX2.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:09:36.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DecoradorCancionBasica.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\DecoradorCancionBasica.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecoradorForms\\DecoradorCancionBasica.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\DecoradorCancionBasica.cs",
+              "RelativeToolTip": "ReproductorMusicaDecoradorForms\\DecoradorCancionBasica.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:09:02.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DecoradorComponenteCancion.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\DecoradorComponenteCancion.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecoradorForms\\DecoradorComponenteCancion.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\DecoradorComponenteCancion.cs",
+              "RelativeToolTip": "ReproductorMusicaDecoradorForms\\DecoradorComponenteCancion.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:09:18.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FormMemoria.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\FormMemoria.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecoradorForms\\FormMemoria.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\FormMemoria.cs",
+              "RelativeToolTip": "ReproductorMusicaDecoradorForms\\FormMemoria.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAIAwwBUAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:35:24.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FormMemoria.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\FormMemoria.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecoradorForms\\FormMemoria.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\FormMemoria.cs [Design]",
+              "RelativeToolTip": "ReproductorMusicaDecoradorForms\\FormMemoria.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:28:31.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FormEfectos.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\FormEfectos.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecoradorForms\\FormEfectos.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\FormEfectos.cs",
+              "RelativeToolTip": "ReproductorMusicaDecoradorForms\\FormEfectos.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAowBcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:21:07.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FormEfectos.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\FormEfectos.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecoradorForms\\FormEfectos.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\FormEfectos.cs [Design]",
+              "RelativeToolTip": "ReproductorMusicaDecoradorForms\\FormEfectos.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:20:57.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FormEditar.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\FormEditar.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecoradorForms\\FormEditar.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\FormEditar.cs",
+              "RelativeToolTip": "ReproductorMusicaDecoradorForms\\FormEditar.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAqwBkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:32:13.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FormEditar.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\FormEditar.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecoradorForms\\FormEditar.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\FormEditar.cs [Design]",
+              "RelativeToolTip": "ReproductorMusicaDecoradorForms\\FormEditar.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:29:09.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PesoLigeroFabricaAlbumes.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\PesoLigeroFabricaAlbumes.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecoradorForms\\PesoLigeroFabricaAlbumes.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\PesoLigeroFabricaAlbumes.cs",
+              "RelativeToolTip": "ReproductorMusicaDecoradorForms\\PesoLigeroFabricaAlbumes.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAABNAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:09:44.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PesoLigeroFabricaArtistas.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\PesoLigeroFabricaArtistas.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecoradorForms\\PesoLigeroFabricaArtistas.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\PesoLigeroFabricaArtistas.cs",
+              "RelativeToolTip": "ReproductorMusicaDecoradorForms\\PesoLigeroFabricaArtistas.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAABRAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:09:46.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PesoLigeroFabricaTiposEfecto.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\PesoLigeroFabricaTiposEfecto.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecoradorForms\\PesoLigeroFabricaTiposEfecto.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\PesoLigeroFabricaTiposEfecto.cs",
+              "RelativeToolTip": "ReproductorMusicaDecoradorForms\\PesoLigeroFabricaTiposEfecto.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAAAAAYAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:09:49.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PesoLigeroTipoEfecto.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\PesoLigeroTipoEfecto.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecoradorForms\\PesoLigeroTipoEfecto.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecoradorForms\\PesoLigeroTipoEfecto.cs",
+              "RelativeToolTip": "ReproductorMusicaDecoradorForms\\PesoLigeroTipoEfecto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:09:51.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PesoLigeroFabricaTiposEfecto.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecorador\\PesoLigeroFabricaTiposEfecto.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecorador\\PesoLigeroFabricaTiposEfecto.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecorador\\PesoLigeroFabricaTiposEfecto.cs",
+              "RelativeToolTip": "ReproductorMusicaDecorador\\PesoLigeroFabricaTiposEfecto.cs",
+              "ViewState": "AQIAACAAAAAAAAAAAAAIwDoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T04:55:34.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PesoLigeroTipoEfecto.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecorador\\PesoLigeroTipoEfecto.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecorador\\PesoLigeroTipoEfecto.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecorador\\PesoLigeroTipoEfecto.cs",
+              "RelativeToolTip": "ReproductorMusicaDecorador\\PesoLigeroTipoEfecto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T04:54:11.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecorador\\Program.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecorador\\Program.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecorador\\Program.cs",
+              "RelativeToolTip": "ReproductorMusicaDecorador\\Program.cs",
+              "ViewState": "AQIAAJoBAAAAAAAAAAAwwLYBAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T04:52:39.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DecoradorCancionBasica.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecorador\\DecoradorCancionBasica.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecorador\\DecoradorCancionBasica.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecorador\\DecoradorCancionBasica.cs",
+              "RelativeToolTip": "ReproductorMusicaDecorador\\DecoradorCancionBasica.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T05:23:09.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "PesoLigeroFabricaArtistas.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecorador\\PesoLigeroFabricaArtistas.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecorador\\PesoLigeroFabricaArtistas.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecorador\\PesoLigeroFabricaArtistas.cs",
+              "RelativeToolTip": "ReproductorMusicaDecorador\\PesoLigeroFabricaArtistas.cs",
+              "ViewState": "AQIAABoAAAAAAAAAAAAAADQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T05:16:10.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "PesoLigeroFabricaAlbumes.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecorador\\PesoLigeroFabricaAlbumes.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecorador\\PesoLigeroFabricaAlbumes.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecorador\\PesoLigeroFabricaAlbumes.cs",
+              "RelativeToolTip": "ReproductorMusicaDecorador\\PesoLigeroFabricaAlbumes.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAwwDMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T05:16:58.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "PesoLigeroArtista.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecorador\\PesoLigeroArtista.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecorador\\PesoLigeroArtista.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecorador\\PesoLigeroArtista.cs",
+              "RelativeToolTip": "ReproductorMusicaDecorador\\PesoLigeroArtista.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T04:58:48.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "PesoLigeroAlbum.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecorador\\PesoLigeroAlbum.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecorador\\PesoLigeroAlbum.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecorador\\PesoLigeroAlbum.cs",
+              "RelativeToolTip": "ReproductorMusicaDecorador\\PesoLigeroAlbum.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T05:01:57.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DecoradorEfectoVelocidadX2.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecorador\\DecoradorEfectoVelocidadX2.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecorador\\DecoradorEfectoVelocidadX2.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecorador\\DecoradorEfectoVelocidadX2.cs",
+              "RelativeToolTip": "ReproductorMusicaDecorador\\DecoradorEfectoVelocidadX2.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T05:28:05.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DecoradorEfectoConcierto.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecorador\\DecoradorEfectoConcierto.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecorador\\DecoradorEfectoConcierto.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecorador\\DecoradorEfectoConcierto.cs",
+              "RelativeToolTip": "ReproductorMusicaDecorador\\DecoradorEfectoConcierto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T05:28:38.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DecoradorEfectoAltaResolucion.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecorador\\DecoradorEfectoAltaResolucion.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecorador\\DecoradorEfectoAltaResolucion.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecorador\\DecoradorEfectoAltaResolucion.cs",
+              "RelativeToolTip": "ReproductorMusicaDecorador\\DecoradorEfectoAltaResolucion.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T05:27:31.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "DecoradorEfecto.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecorador\\DecoradorEfecto.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecorador\\DecoradorEfecto.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecorador\\DecoradorEfecto.cs",
+              "RelativeToolTip": "ReproductorMusicaDecorador\\DecoradorEfecto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T05:24:12.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DecoradorComponenteCancion.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecorador\\DecoradorComponenteCancion.cs",
+              "RelativeDocumentMoniker": "ReproductorMusicaDecorador\\DecoradorComponenteCancion.cs",
+              "ToolTip": "C:\\Users\\luigu\\OneDrive\\Documentos\\2025\\7mo Semestre\\Patrones\\U4\\ReproductorMusicaDecorador3\\ReproductorMusicaDecorador\\DecoradorComponenteCancion.cs",
+              "RelativeToolTip": "ReproductorMusicaDecorador\\DecoradorComponenteCancion.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T05:17:49.249Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
